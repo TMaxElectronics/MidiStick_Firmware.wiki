@@ -7,4 +7,5 @@ Because of the gradual decrease as the integrated value rises with a too high DC
 The integration itself is done by calculating the time a note has been on for after it turned off and adding that to the integration value register, calculating the time a note as been off for when one turns on again and subtracting that value divided by the duty cycle scaler from the integration value.
 
 This is how the the waveforms behave in an edge case. Ignore the y-axis scale, I have moved the waveforms so a normal integration works the way the "scaled" one works in the MidiStick. The blue is the output signal and orange the integral. You can see that with the scaled rate of decrease the accumulated on time (integral) reaches zero just as the next pulse starts.
+
 ![graph](https://tmax-electronics.de/wp-content/uploads/2020/09/graffff.jpg)
