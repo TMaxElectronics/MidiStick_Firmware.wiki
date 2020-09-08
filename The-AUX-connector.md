@@ -11,7 +11,7 @@ I recommend using the output impedance as part of a voltage divider if you want 
 # Using it as an E-STOP input
 Connect the E-STOPs NC (normally closed) position to the pins of the stick. An open between the lines will disable the output.
 
-# Connection for the emergency firmware update
-Connect a normal UART transmitter device so the data going to the MidiStick (TX on the UART bridge) connects to the signal connection and then the grounds of the two devices together. To recover the firmware follow this guide (link will be added once that page is written)
+# Connection for recovery of a bricked device
+Connect a normal UART transmitter device so the data going to the MidiStick (TX on the UART bridge) connects to the signal connection and then the grounds of the two devices together. To recover the firmware follow [this guide](https://github.com/TMaxElectronics/MidiStick_Firmware/wiki/Un-bricking-a-MidiStick)
 
 ![Pinout](https://tmax-electronics.de/wp-content/uploads/2020/09/Aux-out.jpg)
